@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carnet-print"
+version = "0.1.0"
+description = "Turn scanned Bolivian ID images into print-friendly DOCX and PDF sheets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Alex Pizarro" }
+]
+keywords = [
+  "bolivia",
+  "carnet",
+  "id-card",
+  "docx",
+  "pdf",
+  "print",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Printing",
+  "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = [
+  "pillow>=10.0.0",
+  "pymupdf>=1.24.0",
+  "python-docx>=1.1.0",
+]
+
+[project.scripts]
+carnet-print = "carnet_print.cli:main"
+
+[project.urls]
+Homepage = "https://pypi.org/project/carnet-print/"
+Issues = "https://pypi.org/project/carnet-print/"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]

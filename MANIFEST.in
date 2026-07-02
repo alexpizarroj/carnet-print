@@ -1,0 +1,9 @@
+exclude *.pdf
+exclude *.docx
+include example.pdf
+exclude .DS_Store
+exclude pdf_to_carnet_docx.py
+recursive-exclude rendered-* *
+recursive-exclude extracted-images *
+recursive-exclude __pycache__ *
+recursive-exclude .pytest_cache *
